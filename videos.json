@@ -1693,7 +1693,8 @@
   "source": "YouTube",
   "shared_date": "2026-09-26",
   "sport_tags": [
-   "격투(기타)"
+   "MMA",
+   "킥복싱"
   ],
   "fighter_tags": [],
   "status": "keep",
@@ -3152,9 +3153,8 @@
   "source": "YouTube",
   "shared_date": "2024-01-04",
   "sport_tags": [
-   "격투(기타)",
-   "레슬링",
-   "주짓수"
+   "주짓수",
+   "레슬링"
   ],
   "fighter_tags": [],
   "status": "keep",
