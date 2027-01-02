@@ -1,5 +1,27 @@
 [
  {
+  "id": "eda2d6b51a",
+  "url": "https://www.youtube.com/watch?v=vi7n7pGzJl4",
+  "title": "볼카 왜 이렇게 강할까...?",
+  "author": "격투시선",
+  "source": "YouTube",
+  "shared_date": "2027-01-02",
+  "sport_tags": [
+   "UFC",
+   "MMA"
+  ],
+  "fighter_tags": [
+   "Alexander Volkanovski"
+  ],
+  "status": "keep",
+  "note": "",
+  "category": [
+   "그래플링",
+   "타격"
+  ],
+  "category_src": "transcript"
+ },
+ {
   "id": "750add7389",
   "url": "https://www.instagram.com/reel/Dhnk4katLSV/",
   "title": "Telegraph to Bait: 텔레그래프를 미끼로 쓰는 트랩 전략 (Samuel Lee)",
@@ -973,7 +995,8 @@
   ],
   "fighter_tags": [
    "알렉산더 볼카노프스키",
-   "Ruffy"
+   "Ruffy",
+   "Alexander Volkanovski"
   ],
   "status": "keep",
   "note": "",
@@ -1037,7 +1060,8 @@
   "fighter_tags": [
    "케빈 바예호스",
    "알저메인 스털링",
-   "알렉산더 볼카노프스키"
+   "알렉산더 볼카노프스키",
+   "Alexander Volkanovski"
   ],
   "status": "keep",
   "note": "",
@@ -1676,7 +1700,9 @@
    "UFC",
    "무에타이"
   ],
-  "fighter_tags": [],
+  "fighter_tags": [
+   "Alexander Volkanovski"
+  ],
   "status": "keep",
   "note": "",
   "category": [
